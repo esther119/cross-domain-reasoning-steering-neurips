@@ -1,6 +1,6 @@
 # Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains
 
-Esther Yang\*, Wenyu Wang\*, Justin Tandon, Akhilesh Bitla, Madhur Panwar, Kevin Zhu, Anusha Mujumdar
+Esther Yang\*, Wenyu Wang\*, Justin Tandon, Akhilesh Bitla, Kevin Zhu, Madhur Panwar, Anusha Mujumdar
 
 \*Equal contribution
 
